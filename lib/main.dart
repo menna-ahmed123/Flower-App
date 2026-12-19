@@ -82,6 +82,7 @@ class _MyAppState extends State<MyApp> {
   late final AuthCubit _authCubit = getIt<AuthCubit>()
     ..doEvent(const AuthEvent.authCheckRequested());
 
+  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     Intl.defaultLocale = context.locale.languageCode;
@@ -118,3 +119,4 @@ class _MyAppState extends State<MyApp> {
     );
   }
 }
+
